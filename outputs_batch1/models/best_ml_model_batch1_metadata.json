@@ -1,0 +1,43 @@
+{
+  "dataset_file": "dataset_batch1.xlsx",
+  "row_count_raw": 402,
+  "row_count_modeling": 106,
+  "best_overall_random_model": "Baseline Tender Price",
+  "best_ml_model": "ML Dengan Tender Price | Random Forest",
+  "best_ml_metadata": {
+    "scenario_id": "ml_with_tender_price",
+    "scenario_label": "ML Dengan Tender Price",
+    "model_name": "Random Forest",
+    "features": [
+      "tender_price_log",
+      "year",
+      "quarter",
+      "month_num",
+      "type_of_client_model",
+      "type_of_project_model"
+    ],
+    "numeric_features": [
+      "tender_price_log",
+      "year",
+      "quarter",
+      "month_num"
+    ],
+    "categorical_features": [
+      "type_of_client_model",
+      "type_of_project_model"
+    ],
+    "best_params": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 200
+    }
+  },
+  "feature_columns": [
+    "tender_price_log",
+    "year",
+    "quarter",
+    "month_num",
+    "type_of_client_model",
+    "type_of_project_model"
+  ]
+}

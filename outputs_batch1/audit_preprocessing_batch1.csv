@@ -1,0 +1,9 @@
+metric,value
+rows_total,402
+winner_price_valid_rows,130
+tender_price_valid_rows,228
+client_name_valid_rows,402
+project_name_valid_rows,402
+location_missing_rows,119
+month_num_missing,93
+offer_date_proxy_missing,18

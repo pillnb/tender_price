@@ -1,0 +1,14 @@
+﻿metric,value
+rows_total,2622
+unique_client_raw,1078
+unique_client_clean_basic,793
+missing_client_clean_basic,59
+unique_project_raw,2282
+unique_project_clean,2218
+missing_project_clean,57
+year_missing,0
+quarter_missing,0
+month_missing,0
+tender_group_id_missing,0
+min_offer_date_final,2023-01-01 00:00:00
+max_offer_date_final,2025-12-30 00:00:00

@@ -1,0 +1,34 @@
+{
+  "model": "SVR",
+  "scenario": "ML Dengan Tender Price",
+  "params": {
+    "kernel": "linear",
+    "C": 100,
+    "epsilon": 0.1,
+    "gamma": "scale"
+  },
+  "features": [
+    "tender_price_log",
+    "year",
+    "quarter",
+    "month",
+    "type_of_client",
+    "type_of_project"
+  ],
+  "numeric_features": [
+    "tender_price_log",
+    "year",
+    "quarter",
+    "month"
+  ],
+  "categorical_features": [
+    "type_of_client",
+    "type_of_project"
+  ],
+  "target": "winner_price",
+  "target_transform": "np.log1p",
+  "prediction_inverse_transform": "np.expm1",
+  "training_rows_final": 673,
+  "validation_file": "c:\\Users\\vasky\\Downloads\\tender_price\\bki_tender_validation_2026.xlsx",
+  "note": "Model dilatih ulang pada seluruh dataset historis final, lalu divalidasi pada data 2026 tanpa memasukkan data 2026 ke training."
+}

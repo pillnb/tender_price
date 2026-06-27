@@ -1,0 +1,14 @@
+column,missing_count,missing_pct
+winner_price,309,68.97
+tender_price,202,45.09
+reason_for_losing,169,37.72
+location,119,26.56
+month_name,103,22.99
+quarter,30,6.7
+year,30,6.7
+win_lose_label,10,2.23
+client_name,0,0.0
+project_name,0,0.0
+source_row_id,0,0.0
+type_of_client,0,0.0
+type_of_project,0,0.0

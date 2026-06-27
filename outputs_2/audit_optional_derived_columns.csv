@@ -1,0 +1,13 @@
+﻿column,available_in_input,note
+year,False,dibentuk dari offer_date_final
+quarter,False,dibentuk dari offer_date_final
+month,False,dibentuk dari offer_date_final
+project_name_clean,False,dibentuk dari teks mentah
+client_name_clean,False,dibentuk dari teks mentah
+offer_no_normalized,False,dibentuk dari teks mentah
+tender_group_id,False,dibentuk dari teks mentah
+win_lose,False,dibentuk untuk EDA/dataset regresi
+price_ratio,False,dibentuk untuk EDA/dataset regresi
+tender_price_parse_status,False,hanya audit extractor; tidak wajib untuk modeling
+winner_price_parse_status,False,hanya audit extractor; tidak wajib untuk modeling
+offer_date_from_fallback,False,hanya audit extractor; tidak wajib untuk modeling

@@ -1,0 +1,11 @@
+﻿step,n_before,removed,remaining,note
+00_df_all_tenders,2622,0,2622,Dataset seluruh tender setelah standardisasi perusahaan dan feature engineering
+01_client_name_valid,2622,59,2563,Filter client_name tidak kosong
+02_project_name_valid,2563,7,2556,Filter project_name tidak kosong
+03_tender_price_valid,2556,31,2525,Filter tender_price valid dan > 0
+04_winner_price_valid,2525,1845,680,Filter winner_price valid dan > 0
+05_required_features_complete,680,0,680,Filter seluruh fitur wajib model lengkap
+06_tender_price_min_1M,680,3,677,Filter tender_price >= 1.000.000
+07_winner_price_min_1M,677,1,676,Filter winner_price >= 1.000.000
+08_price_ratio_min_0_1,676,2,674,Filter price_ratio >= 0.1
+09_price_ratio_max_10,674,1,673,Filter price_ratio <= 10

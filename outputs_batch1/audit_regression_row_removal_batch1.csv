@@ -1,0 +1,13 @@
+filter,removed,remaining
+start_from_df_all_tenders,0,402
+filter_client_name_valid,0,402
+filter_project_name_valid,0,402
+filter_tender_price_valid,174,228
+filter_winner_price_valid,99,129
+dropna_winner_price,0,129
+dropna_tender_price,0,129
+dropna_year,3,126
+dropna_quarter,0,126
+dropna_month_num,20,106
+dropna_type_of_client,0,106
+dropna_type_of_project,0,106

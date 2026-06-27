@@ -1,0 +1,6 @@
+﻿metric,value
+unique_client_raw,1078
+unique_client_clean_basic,793
+unique_client_standardized,650
+missing_client_standardized,59
+manual_alias_mapping_rows_applied,2500

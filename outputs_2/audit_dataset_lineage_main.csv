@@ -1,0 +1,4 @@
+﻿dataset,rows,description
+df_extracted,2622,"Dataset base hasil extractor: memuat kolom referensi, kolom asli, dan parsing dasar harga/tanggal; cleaning lanjutan dibuat di notebook prediction"
+df_all_tenders,2622,"Data setelah cleaning lanjutan, standardisasi nama perusahaan, dan feature engineering; target kosong tetap dipertahankan untuk EDA/win rate"
+df_model_regression,673,"Data khusus regresi; hanya baris dengan client/project valid, target winner_price valid, fitur wajib lengkap, dan lolos filter invalid price berbasis aturan bisnis"

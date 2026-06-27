@@ -1,0 +1,4 @@
+﻿dataset,rows,description
+df_extracted,448,Dataset tabular hasil extractor dari workbook mentah multi-sheet
+df_all_tenders,448,Data setelah standardisasi nama perusahaan dan feature engineering; target kosong tetap dipertahankan untuk EDA win/lose
+df_model_regression,111,Data khusus regresi; hanya baris dengan target winner_price dan fitur wajib lengkap

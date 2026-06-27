@@ -1,0 +1,8 @@
+﻿model,split,MAE,RMSE,MAPE,scenario_id,scenario_label,base_model,uses_tender_price,pred_col,MAE_Rp,RMSE_Rp,MAPE_pct
+Baseline Tender Price,temporal_test,1154074.0740740988,8568175.39675919,4.566285374690366,baseline,Baseline Tender Price,Baseline Tender Price,True,pred_baseline_tender_price,Rp 1.154.074,Rp 8.568.175,4.57%
+SVR | ML Dengan Tender Price,temporal_test,2907000.2875154573,9246609.782948893,8.303345109498684,with_tender_price,ML Dengan Tender Price,SVR,True,pred_with_tender_price_svr,Rp 2.907.000,Rp 9.246.610,8.30%
+Linear Regression | ML Dengan Tender Price,temporal_test,5089031.719578108,12360384.95765693,13.526882084720334,with_tender_price,ML Dengan Tender Price,Linear Regression,True,pred_with_tender_price_linear_regression,Rp 5.089.032,Rp 12.360.385,13.53%
+Random Forest | ML Dengan Tender Price,temporal_test,5647546.06794758,14173110.039552242,15.593768622872773,with_tender_price,ML Dengan Tender Price,Random Forest,True,pred_with_tender_price_random_forest,Rp 5.647.546,Rp 14.173.110,15.59%
+Linear Regression | ML Tanpa Tender Price,temporal_test,22870805.47330344,41832562.774983235,147.79964569619858,without_tender_price,ML Tanpa Tender Price,Linear Regression,False,pred_without_tender_price_linear_regression,Rp 22.870.805,Rp 41.832.563,147.80%
+SVR | ML Tanpa Tender Price,temporal_test,22945350.25083299,42090256.46175658,149.00692195140542,without_tender_price,ML Tanpa Tender Price,SVR,False,pred_without_tender_price_svr,Rp 22.945.350,Rp 42.090.256,149.01%
+Random Forest | ML Tanpa Tender Price,temporal_test,25429512.939578004,44697331.14576548,182.73459141042872,without_tender_price,ML Tanpa Tender Price,Random Forest,False,pred_without_tender_price_random_forest,Rp 25.429.513,Rp 44.697.331,182.73%

@@ -1,0 +1,6 @@
+﻿metric,value
+raw_validation_rows,342
+period_filtered_rows,339
+predictable_rows,339
+evaluable_rows_with_actual_winner_price,219
+rows_without_actual_winner_price,120

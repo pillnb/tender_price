@@ -1,0 +1,6 @@
+﻿metric,value
+rows_all_tenders,2622.0
+rows_regression_before_invalid_filter,680.0
+rows_removed_invalid_price,7.0
+rows_final_regression_dataset,673.0
+removed_invalid_price_percentage,1.0294117647058822

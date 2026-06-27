@@ -1,0 +1,8 @@
+﻿step,rows,columns,note
+01_load_extracted_dataset,2622,26,Dataset base hasil extractor berhasil dibaca. Feature engineering lanjutan dilakukan di notebook price prediction.
+02_validate_and_create_prediction_columns,2622,35,Dataset base divalidasi; kolom cleaning lanjutan dan feature engineering awal dibuat di notebook prediction.
+03_drop_pii_columns,2622,32,"Kolom PII/non-prediktif dihapus dari dataframe kerja: ['contact_person', 'phone', 'email']"
+07_client_standardization,2622,34,Nama perusahaan distandarisasi menjadi client_name_standardized.
+08_feature_type_of_client,2622,36,Type of Client dibentuk hanya dari client_type_mapping.xlsx; unmapped diisi LAIN-LAIN.
+10_create_all_tenders_dataset,2622,38,Dataset akhir untuk EDA seluruh tender.
+11_create_regression_dataset,673,41,"Dataset regresi dengan target winner_price valid, fitur wajib lengkap, dan filter invalid price berbasis aturan bisnis."

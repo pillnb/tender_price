@@ -1,0 +1,8 @@
+﻿analysis,dataframe,rows,columns,note
+Distribusi Type of Client,df_all_tenders,2622,38,EDA seluruh tender
+Distribusi Type of Project,df_all_tenders,2622,38,EDA seluruh tender
+Histogram tender_price,df_all_tenders,2561,38,Data positif non-missing untuk tender_price; visual di-clip <= P95
+Histogram winner_price,df_all_tenders,690,38,Data positif non-missing untuk winner_price; visual di-clip <= P95
+Scatter tender_price vs winner_price,df_model_regression,635,41,Plot dataset regresi yang di-clip <= P95 untuk kedua sumbu
+Rata-rata harga per bulan,df_all_tenders,2622,38,Agregasi mean bulanan
+Win rate per type_of_client,df_all_tenders,2622,38,Analisis win rate seluruh tender

@@ -1,0 +1,3 @@
+﻿column,dtype,missing_count,non_positive_count,parse_status_top
+tender_price,float64,202,0,"parsed, missing_or_invalid"
+winner_price,float64,309,0,"missing_or_invalid, parsed"

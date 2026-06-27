@@ -1,0 +1,3 @@
+dataset,rows,columns
+df_all_tenders,402,24
+df_model_regression,106,28

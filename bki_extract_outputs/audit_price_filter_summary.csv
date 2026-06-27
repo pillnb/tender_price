@@ -1,0 +1,11 @@
+metric,value
+rows_before_price_filter,2964.0
+invalid_tender_price_rows,128.0
+invalid_winner_price_rows,97.0
+extreme_price_ratio_rows,5.0
+unique_rows_removed,218.0
+rows_after_price_filter,2746.0
+min_valid_price,100000.0
+max_valid_price,1000000000.0
+min_valid_ratio,0.1
+max_valid_ratio,10.0

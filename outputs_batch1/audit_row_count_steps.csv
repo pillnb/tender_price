@@ -1,0 +1,12 @@
+﻿step,rows,columns,note
+01_loaded_batch1_workbook,448,43,Workbook Batch 1 berbentuk tabular berhasil dibaca dan distandardisasi ke nama kolom internal notebook.
+02_validate_extracted_columns,448,43,Struktur kolom dataset hasil extractor divalidasi; token kosong diseragamkan menjadi NaN.
+03_drop_pii_columns,448,40,"Kolom PII/non-prediktif dihapus dari dataframe kerja: ['contact_person', 'phone', 'email']"
+04_validate_extracted_price,448,40,Kolom harga hasil extractor diaudit kembali; tidak dilakukan parsing ulang pada notebook utama.
+05_validate_extracted_date,448,40,Kolom tanggal dan fitur waktu hasil extractor divalidasi; tidak dilakukan parsing ulang.
+06_validate_extracted_text,448,40,Kolom teks dasar hasil extractor divalidasi dan raw traceability dipastikan tersedia.
+07_client_standardization,448,42,Nama perusahaan distandarisasi menjadi client_name_canonical.
+07_assign_type_of_client,448,42,Type of Client memakai kolom Excel Batch 1 jika tersedia; fallback mapping/rule hanya dipakai jika kolom tidak tersedia.
+08_assign_type_of_project,448,42,Type of Project memakai kolom Excel Batch 1 jika tersedia; fallback classifier hanya dipakai jika kolom tidak tersedia.
+10_create_all_tenders_dataset,448,43,Dataset akhir untuk EDA seluruh tender.
+11_create_regression_dataset,111,45,Dataset regresi dengan target winner_price valid dan fitur wajib lengkap.

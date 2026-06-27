@@ -1,0 +1,5 @@
+﻿audit_item,finding,interpretation
+Random test: best ML vs baseline,Best ML = SVR | ML Dengan Tender Price; improvement MAE vs baseline = -13.24%; improvement MAPE = -0.95 percentage point.,Peningkatan ML terhadap baseline kecil; jangan klaim ML jauh lebih superior.
+Skenario tanpa vs dengan tender_price,Best tanpa tender_price = Random Forest | ML Tanpa Tender Price; best dengan tender_price = SVR | ML Dengan Tender Price; selisih MAE = 78.28%.,Skenario terbaik adalah ML Dengan Tender Price.
+Temporal split best model,Model terbaik temporal split berdasarkan MAE = Baseline Tender Price.,Baseline lebih baik pada data masa depan; posisikan ML sebagai alat koreksi/validasi tambahan.
+CV vs random test scale,CV MAE terbaik / random test MAE terbaik = 2.65x.,Skala CV relatif masih masuk akal terhadap random test.

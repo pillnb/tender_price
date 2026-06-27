@@ -1,0 +1,8 @@
+﻿metric,value
+rows_before_invalid_filter,680
+removed_tender_price_below_1M,3
+removed_winner_price_below_1M,3
+removed_price_ratio_below_0_1,2
+removed_price_ratio_above_10,2
+total_removed_invalid_rows,7
+rows_after_invalid_filter,673

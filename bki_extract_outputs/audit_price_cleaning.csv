@@ -1,0 +1,6 @@
+column,status,count
+tender_price,OK_NUMERIC,1502
+tender_price,OK_TEXT,1244
+winner_price,MISSING,1853
+winner_price,OK_TEXT,783
+winner_price,OK_NUMERIC,110

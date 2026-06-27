@@ -1,0 +1,7 @@
+﻿step,rows_before,rows_after,rows_removed,note
+01_client_name_valid,2622,2563,59,client_name tidak kosong
+02_project_name_valid,2563,2556,7,project_name tidak kosong
+03_tender_price_valid,2556,2525,31,tender_price valid dan > 0
+04_winner_price_valid,2525,680,1845,winner_price valid dan > 0
+05_required_features_complete,680,680,0,fitur wajib model lengkap
+06_invalid_price_filter,680,673,7,tender_price/winner_price >= 1 juta dan 0.1 <= price_ratio <= 10

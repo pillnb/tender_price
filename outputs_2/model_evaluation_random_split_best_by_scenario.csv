@@ -1,0 +1,3 @@
+﻿scenario_label,model,MAE_Rp,RMSE_Rp,MAPE_pct
+ML Dengan Tender Price,SVR | ML Dengan Tender Price,Rp 3.456.271,Rp 11.216.181,10.83%
+ML Tanpa Tender Price,Random Forest | ML Tanpa Tender Price,Rp 15.915.089,Rp 36.727.450,125.77%

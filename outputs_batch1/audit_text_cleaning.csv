@@ -1,0 +1,7 @@
+﻿metric,value
+unique_client_raw,116
+unique_client_clean_basic,106
+missing_client_clean_basic,0
+unique_project_raw,284
+unique_project_clean,277
+missing_project_clean,0

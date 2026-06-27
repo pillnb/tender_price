@@ -1,0 +1,15 @@
+model,scenario_id,scenario_label,split,MAE,RMSE,MAPE,pred_col,MAE_Rp,RMSE_Rp,MAPE_pct
+Baseline Tender Price,baseline,Baseline Tender Price,random_train,1055680567.0476191,7856490493.926832,17688.689593716375,pred_baseline_tender_price,Rp 1.055.680.567,Rp 7.856.490.494,17688.69%
+Baseline Tender Price,baseline,Baseline Tender Price,random_test,171440334.9090909,801104719.0848274,0.9716244165730177,pred_baseline_tender_price,Rp 171.440.335,Rp 801.104.719,0.97%
+Linear Regression,ml_without_tender_price,ML Tanpa Tender Price,random_train,6959304234.616189,12324046413.158175,402.181369651742,pred_ml_without_tender_price_linear_regression,Rp 6.959.304.235,Rp 12.324.046.413,402.18%
+Linear Regression,ml_without_tender_price,ML Tanpa Tender Price,random_test,5909953219.351199,12046637360.600706,431.58293310502734,pred_ml_without_tender_price_linear_regression,Rp 5.909.953.219,Rp 12.046.637.361,431.58%
+Random Forest,ml_without_tender_price,ML Tanpa Tender Price,random_train,4891648763.900643,9911432884.200098,185.26988338791634,pred_ml_without_tender_price_random_forest,Rp 4.891.648.764,Rp 9.911.432.884,185.27%
+Random Forest,ml_without_tender_price,ML Tanpa Tender Price,random_test,3680295580.3538013,10271809687.892845,274.284792405632,pred_ml_without_tender_price_random_forest,Rp 3.680.295.580,Rp 10.271.809.688,274.28%
+SVR,ml_without_tender_price,ML Tanpa Tender Price,random_train,5563322069.31893,10884153078.126606,637.363308407609,pred_ml_without_tender_price_svr,Rp 5.563.322.069,Rp 10.884.153.078,637.36%
+SVR,ml_without_tender_price,ML Tanpa Tender Price,random_test,3968166039.4618196,10095336904.448221,438.0377555216564,pred_ml_without_tender_price_svr,Rp 3.968.166.039,Rp 10.095.336.904,438.04%
+Linear Regression,ml_with_tender_price,ML Dengan Tender Price,random_train,2359696821.9075065,5912303440.058732,1090.129205308344,pred_ml_with_tender_price_linear_regression,Rp 2.359.696.822,Rp 5.912.303.440,1090.13%
+Linear Regression,ml_with_tender_price,ML Dengan Tender Price,random_test,2492582729.165015,9526968905.845175,30.666254574549377,pred_ml_with_tender_price_linear_regression,Rp 2.492.582.729,Rp 9.526.968.906,30.67%
+Random Forest,ml_with_tender_price,ML Dengan Tender Price,random_train,879198256.9731209,4773148353.118415,37.454166678889436,pred_ml_with_tender_price_random_forest,Rp 879.198.257,Rp 4.773.148.353,37.45%
+Random Forest,ml_with_tender_price,ML Dengan Tender Price,random_test,1175072375.3356373,4250985133.659281,13.37454746968566,pred_ml_with_tender_price_random_forest,Rp 1.175.072.375,Rp 4.250.985.134,13.37%
+SVR,ml_with_tender_price,ML Dengan Tender Price,random_train,515404958.5598918,1129140364.5356398,123.52088557270385,pred_ml_with_tender_price_svr,Rp 515.404.959,Rp 1.129.140.365,123.52%
+SVR,ml_with_tender_price,ML Dengan Tender Price,random_test,2547143499.560539,9968543339.272875,31.023950047994347,pred_ml_with_tender_price_svr,Rp 2.547.143.500,Rp 9.968.543.339,31.02%

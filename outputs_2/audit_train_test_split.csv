@@ -1,0 +1,7 @@
+﻿metric,value
+split_strategy,GroupShuffleSplit
+train_rows,539
+test_rows,134
+train_unique_groups,508
+test_unique_groups,127
+overlap_groups_train_test,0

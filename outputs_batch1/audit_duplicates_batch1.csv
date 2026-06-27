@@ -1,0 +1,4 @@
+metric,value
+duplicate_full_rows,46
+rows_before_dedup,448
+rows_after_dedup,402

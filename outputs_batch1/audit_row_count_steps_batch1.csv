@@ -1,0 +1,5 @@
+step,rows,columns,note
+01_load_excel_batch1,448,12,Dataset Batch 1 dibaca langsung dari file Excel tabular.
+02_remove_full_duplicates,402,13,46 duplikasi penuh dihapus agar observasi identik tidak terhitung ganda.
+03_preprocessing_batch1,402,24,Kolom teks dibersihkan sambil memisahkan missing asli vs kategori UNKNOWN untuk analisis.
+04_build_regression_dataset,106,28,Dataset regresi difilter bertahap sesuai metodologi TA dan tidak memakai location sebagai fitur model.

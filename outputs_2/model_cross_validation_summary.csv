@@ -1,0 +1,7 @@
+﻿model,scenario_id,scenario_label,base_model,uses_tender_price,cv_strategy,cv_folds,MAE_mean,MAE_std,MAE_mean_Rp,MAE_std_Rp
+SVR | ML Dengan Tender Price,with_tender_price,ML Dengan Tender Price,SVR,True,GroupKFold,5,8100264.919287896,3218665.480961929,Rp 8.100.265,Rp 3.218.665
+Linear Regression | ML Dengan Tender Price,with_tender_price,ML Dengan Tender Price,Linear Regression,True,GroupKFold,5,9149500.617851894,2135327.242573429,Rp 9.149.501,Rp 2.135.327
+Random Forest | ML Dengan Tender Price,with_tender_price,ML Dengan Tender Price,Random Forest,True,GroupKFold,5,9717245.30201474,1945105.3660827114,Rp 9.717.245,Rp 1.945.105
+Linear Regression | ML Tanpa Tender Price,without_tender_price,ML Tanpa Tender Price,Linear Regression,False,GroupKFold,5,26960396.83529951,3244538.728817797,Rp 26.960.397,Rp 3.244.539
+SVR | ML Tanpa Tender Price,without_tender_price,ML Tanpa Tender Price,SVR,False,GroupKFold,5,27366515.196661882,2805713.9988098107,Rp 27.366.515,Rp 2.805.714
+Random Forest | ML Tanpa Tender Price,without_tender_price,ML Tanpa Tender Price,Random Forest,False,GroupKFold,5,27855591.487872295,2877704.9456213433,Rp 27.855.591,Rp 2.877.705
